@@ -333,6 +333,11 @@ silently resurrect discarded entries**; name drift is reconciled with the
 Phase-2 dedup logic.
 
 ## Status
+> **Stopped since 2026-08-17.** The n8n move to k3s left Redis and the Spotify
+> environment behind (lentago/osmunda#27), and nothing below has run since. The
+> rest of this section describes the stack as it ran until then; what bringing
+> it back needs is listed in issue #104.
+
 **Live.** Both workflows are active on LXC 113 and verified end-to-end.
 
 - **Producer** (daily → Redis) — **active** (`spotifyHarvest01`), daily 06:00.

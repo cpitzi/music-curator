@@ -30,7 +30,8 @@ roll-up, `2026-07.json`, landed this way. See the
 
 The harvester stack stopped on 2026-08-17 (the n8n move to k3s left Redis and
 the Spotify environment behind; tracked in lentago/osmunda#27). Two files here
-were built by hand on 2026-12-18 with the consumer's own aggregation code from
+were built outside the consumer, in a Claude Code session on 2026-12-18, with
+the consumer's own aggregation code from
 [`../../harvest/gen_rollup.py`](../../harvest/gen_rollup.py), run locally:
 
 - **`2026-08.json`** rolls up the 17 daily snapshots (2026-08-01 to 2026-08-17)

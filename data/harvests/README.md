@@ -19,11 +19,34 @@ for what Spotify exposes.
 
 ## Status
 
-**Live.** Both the daily → Redis producer and the monthly consumer are active on
+**Stopped since 2026-08-17** (see *Roll-ups built outside the consumer* below).
+While it ran, the daily → Redis producer and the monthly consumer were active on
 the n8n box and verified end-to-end. The consumer commits each `YYYY-MM.json`
 here via an auto-merged PR (direct-to-`main` is blocked by a ruleset). The first
 roll-up, `2026-07.json`, landed this way. See the
 [harvest README's Status](../../harvest/README.md#status).
+
+## Roll-ups built outside the consumer
+
+The harvester stack stopped on 2026-08-17 (the n8n move to k3s left Redis and
+the Spotify environment behind; tracked in lentago/osmunda#27). Two files here
+were built outside the consumer, in a Claude Code session on 2026-12-18, with
+the consumer's own aggregation code from
+[`../../harvest/gen_rollup.py`](../../harvest/gen_rollup.py), run locally:
+
+- **`2026-08.json`** rolls up the 17 daily snapshots (2026-08-01 to 2026-08-17)
+  recovered from the stopped Redis volume's append-only log. It is the file the
+  2026-09-01 consumer run would have committed.
+- **`2026-12.json`** rolls up a single on-demand snapshot taken 2026-12-19 UTC.
+  With one snapshot day its `new_follow` and `unfollowed` fields carry no
+  information. Read follow changes by diffing its `followed` set against
+  `2026-08.json`. If the consumer is running again by 2027-01-01, its own
+  `2026-12.json` replaces this one.
+
+**September, October and November 2026 have no roll-ups**, and the Web API
+cannot rebuild them: `recently-played` holds only the last 50 plays. Per-play
+history for that gap comes only from a fresh GDPR Extended Streaming History
+export.
 
 ## These are inputs, not the inventory
 

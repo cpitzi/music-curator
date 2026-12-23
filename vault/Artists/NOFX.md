@@ -14,7 +14,7 @@ tags: ["artist", "rock", "rotation-historical"]
 
 **Category:** Rock › [[Punk & Hardcore]]
 
-**Rotation:** historical — effectively absent from the stream. 4 plays in the trailing 18 months (7 lifetime), last on 2026-01-27.
+**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (7 lifetime), last on 2026-01-27.
 
 ## Albums (2)
 - Punk In Drublic

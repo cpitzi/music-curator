@@ -14,7 +14,7 @@ tags: ["artist", "hip-hop", "rotation-dormant"]
 
 **Category:** Hip-Hop › [[Golden Age]]
 
-**Rotation:** dormant — played, but not lately. 5 plays in the trailing 18 months (49 lifetime, 2 h), last on 2026-06-04.
+**Rotation:** dormant — played, but not lately. 1 play in the trailing 18 months (49 lifetime, 2 h), last on 2026-06-04.
 
 **By year:** 2022 ▆16 · 2023 ▃6 · 2024 █22 · 2025 ▂4 · 2026 ▁1
 

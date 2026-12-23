@@ -62,7 +62,7 @@ The conceptual core is a **five-phase triage** that turns a raw collection dump 
 The toolchain keeps the inventory alive after the initial triage. Each merge layer is a stdlib-only Python tool that folds one data source into a `data/` sidecar, keyed to the roster by the `alnum()` accent-folding dedup key in [`curator_lib.py`](curator_lib.py):
 
 - **[`validate.py`](validate.py)** — validates `data/music-inventory.json` against the JSON schema plus cross-field checks. Runs in CI on every PR via `integrity.yml`.
-- **[`streaming_merge.py`](streaming_merge.py)** — folds the Spotify GDPR streaming export into `streaming-summary.json` and stamps a `rotation` class (current / dormant / historical) onto each artist.
+- **[`streaming_merge.py`](streaming_merge.py)** — folds the Spotify GDPR streaming export into `streaming-summary.json`, adds any newer plays from the quicker Account data export, and stamps a `rotation` class (current / dormant / historical) onto each artist.
 - **[`harvest_merge.py`](harvest_merge.py)** — folds live Spotify follow events into `follows.json`, with reservoir auto-seeding for new artists.
 - **[`discography_merge.py`](discography_merge.py)** — merges per-artist full-discography harvests into `discographies.json`, matched against owned albums.
 - **[`obsidian_driver.py`](obsidian_driver.py)** — renders `data/` into the `vault/` Obsidian graph: artist notes, category hubs, collaboration edges, and session-tie edges from shared personnel.
@@ -75,7 +75,7 @@ The toolchain keeps the inventory alive after the initial triage. Each merge lay
   - [`music-inventory.json`](data/music-inventory.json) — the cleaned, tagged inventory (schema-validated in CI).
   - [`credits.json`](data/credits.json) — the per-album personnel layer that drives the session-tie edges.
   - [`discographies.json`](data/discographies.json) — the seeded full-discography layer: every known recording for selected anchor artists (owned or not), harvested from canonical discography pages and cross-matched against the collection by [`discography_merge.py`](discography_merge.py).
-  - [`streaming-summary.json`](data/streaming-summary.json) — the listening layer: per-artist play counts, minutes and per-year history from the Spotify Extended Streaming History export, merged in by [`streaming_merge.py`](streaming_merge.py), which also stamps a `rotation` class onto each artist. The raw export stays untracked — it carries per-play IP addresses.
+  - [`streaming-summary.json`](data/streaming-summary.json) — the listening layer: per-artist play counts, minutes and per-year history from the Spotify Extended Streaming History export (plus newer plays from the Account data export), merged in by [`streaming_merge.py`](streaming_merge.py), which also stamps a `rotation` class onto each artist. The raw export stays untracked — it carries per-play IP addresses.
   - [`follows.json`](data/follows.json) — the follow layer: per-artist follow provenance (when, the triggering song, seed-ties) folded from the live Spotify follow watcher by [`harvest_merge.py`](harvest_merge.py). A follow can seed a new artist into the reservoir; see [`harvest/`](harvest/).
 - **[`vault/`](vault/)** — the wiki itself: a generated Obsidian vault whose **graph view** turns the taste profile into a visual artist map. See below.
 - **[`obsidian_driver.py`](obsidian_driver.py)** — the driver that renders `data/` into `vault/`.

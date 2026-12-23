@@ -14,7 +14,7 @@ tags: ["artist", "pop", "rotation-dormant"]
 
 **Category:** Pop › [[Art-Pop & New Wave]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (93 lifetime, 5 h), last on 2025-02-06.
+**Rotation:** dormant — played, but not lately. 93 lifetime plays, none recent, last on 2025-02-06.
 
 **By year:** 2018 ▄14 · 2019 ▆25 · 2020 █32 · 2021 ▄12 · 2022 ▃7 · 2025 ▂3
 

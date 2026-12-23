@@ -174,7 +174,9 @@ A broad snapshot. Relevant-to-taste contents:
 - **Playlists** — names, descriptions, tracks (artist/album/title), dates,
   follower counts.
 - **Streaming history — trailing 1 year only** (timestamp UTC, artist,
-  title, `ms_played`). The lifetime version is Tier 2.
+  title, `ms_played`). The lifetime version is Tier 2. `streaming_merge.py`
+  uses this one to top up the extended history with plays newer than its last
+  row.
 - **Your Library** — saved songs, albums, artists, shows, episodes, each
   with its Spotify URI.
 - **Search queries** — term, date, device, which result was tapped.

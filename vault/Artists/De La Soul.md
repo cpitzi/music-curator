@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Golden Age"
 era: "1989-now"
 rotation: "current"
-plays: 70
-last_played: "2026-06-04"
+plays: 92
+last_played: "2026-12-13"
 album_count: 2
 tags: ["artist", "hip-hop", "rotation-current"]
 ---
@@ -14,9 +14,9 @@ tags: ["artist", "hip-hop", "rotation-current"]
 
 **Category:** Hip-Hop › [[Golden Age]]
 
-**Rotation:** current — still in play. 45 plays in the trailing 18 months (70 lifetime, 3 h), last on 2026-06-04.
+**Rotation:** current — still in play. 59 plays in the trailing 18 months (92 lifetime, 4 h), last on 2026-12-13.
 
-**By year:** 2018 ▁1 · 2020 ▁1 · 2022 ▁1 · 2023 ▇20 · 2024 ▂2 · 2025 █23 · 2026 █22
+**By year:** 2018 ▁1 · 2020 ▁1 · 2022 ▁1 · 2023 ▄20 · 2024 ▁2 · 2025 ▅23 · 2026 █44
 
 **Session ties:** [[Prince Paul]] · [[Talib Kweli & Hi Tek]]
 

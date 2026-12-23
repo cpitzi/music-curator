@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Golden Age"
 era: "1990s"
 rotation: "dormant"
-plays: 33
-last_played: "2025-12-10"
+plays: 34
+last_played: "2026-10-31"
 album_count: 2
 tags: ["artist", "hip-hop", "rotation-dormant"]
 ---
@@ -14,9 +14,9 @@ tags: ["artist", "hip-hop", "rotation-dormant"]
 
 **Category:** Hip-Hop › [[Golden Age]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (33 lifetime, 2 h), last on 2025-12-10.
+**Rotation:** dormant — played, but not lately. 3 plays in the trailing 18 months (34 lifetime, 2 h), last on 2026-10-31.
 
-**By year:** 2018 █13 · 2019 ▃3 · 2021 ▂1 · 2022 ▅8 · 2023 ▄6 · 2025 ▂2
+**By year:** 2018 █13 · 2019 ▃3 · 2021 ▂1 · 2022 ▅8 · 2023 ▄6 · 2025 ▂2 · 2026 ▂1
 
 **Session ties:** [[Ozomatli]]
 

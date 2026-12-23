@@ -4,8 +4,8 @@ category: "Rock"
 subcategory: "Classic Rock"
 era: "1960s-70s"
 rotation: "current"
-plays: 50
-last_played: "2026-02-14"
+plays: 56
+last_played: "2026-10-30"
 album_count: 7
 tags: ["artist", "rock", "rotation-current"]
 ---
@@ -14,9 +14,9 @@ tags: ["artist", "rock", "rotation-current"]
 
 **Category:** Rock › [[Classic Rock]]
 
-**Rotation:** current — still in play. 15 plays in the trailing 18 months (50 lifetime, 4 h), last on 2026-02-14.
+**Rotation:** current — still in play. 21 plays in the trailing 18 months (56 lifetime, 4 h), last on 2026-10-30.
 
-**By year:** 2019 ▇12 · 2021 ▁1 · 2022 █14 · 2023 ▃3 · 2024 ▃5 · 2025 █14 · 2026 ▁1
+**By year:** 2019 ▇12 · 2021 ▁1 · 2022 █14 · 2023 ▃3 · 2024 ▃5 · 2025 █14 · 2026 ▅7
 
 **Session ties:** [[Robert Plant]] · [[Them Crooked Vultures]]
 

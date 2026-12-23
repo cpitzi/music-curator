@@ -3,18 +3,18 @@ type: "artist"
 category: "Rock"
 subcategory: "Punk & Hardcore"
 era: "1980s-now"
-rotation: "current"
+rotation: "dormant"
 plays: 77
 last_played: "2025-02-22"
 album_count: 2
-tags: ["artist", "rock", "rotation-current"]
+tags: ["artist", "rock", "rotation-dormant"]
 ---
 
 # The Pogues
 
 **Category:** Rock › [[Punk & Hardcore]]
 
-**Rotation:** current — still in play. 30 plays in the trailing 18 months (77 lifetime, 3 h), last on 2025-02-22.
+**Rotation:** dormant — played, but not lately. 77 lifetime plays, none recent, last on 2025-02-22.
 
 **By year:** 2018 ▁1 · 2020 ▁1 · 2021 ▁2 · 2022 █37 · 2023 ▂6 · 2025 ▇30
 

@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Underground"
 era: "1990s-now"
 rotation: "historical"
-plays: 7
-last_played: "2024-10-04"
+plays: 8
+last_played: "2026-07-13"
 album_count: 1
 tags: ["artist", "hip-hop", "rotation-historical"]
 ---
@@ -14,7 +14,7 @@ tags: ["artist", "hip-hop", "rotation-historical"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 7 lifetime plays, none recent, last on 2024-10-04.
+**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (8 lifetime), last on 2026-07-13.
 
 **Session ties:** [[Jedi Mind Tricks]]
 

@@ -4,8 +4,8 @@ category: "Rock"
 subcategory: "Classic Rock"
 era: "1960s-70s"
 rotation: "current"
-plays: 169
-last_played: "2026-01-19"
+plays: 170
+last_played: "2026-07-12"
 album_count: 4
 tags: ["artist", "rock", "rotation-current"]
 ---
@@ -14,9 +14,9 @@ tags: ["artist", "rock", "rotation-current"]
 
 **Category:** Rock › [[Classic Rock]]
 
-**Rotation:** current — still in play. 21 plays in the trailing 18 months (169 lifetime, 8 h), last on 2026-01-19.
+**Rotation:** current — still in play. 18 plays in the trailing 18 months (170 lifetime, 8 h), last on 2026-07-12.
 
-**By year:** 2019 ▁3 · 2020 █51 · 2021 ▇42 · 2022 █50 · 2024 ▁2 · 2025 ▂4 · 2026 ▃17
+**By year:** 2019 ▁3 · 2020 █51 · 2021 ▇42 · 2022 █50 · 2024 ▁2 · 2025 ▂4 · 2026 ▃18
 
 **Session ties:** [[Billy Preston]] · [[Eric Clapton And Steve Winwood]]
 

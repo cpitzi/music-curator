@@ -3,8 +3,8 @@ type: "artist"
 category: "Latin"
 era: "2000s-now"
 rotation: "historical"
-plays: 2
-last_played: "2026-06-26"
+plays: 3
+last_played: "2026-07-13"
 album_count: 3
 tags: ["artist", "latin", "rotation-historical"]
 ---
@@ -13,7 +13,7 @@ tags: ["artist", "latin", "rotation-historical"]
 
 **Category:** [[Latin]]
 
-**Rotation:** historical — effectively absent from the stream. 2 plays in the trailing 18 months (2 lifetime), last on 2026-06-26.
+**Rotation:** historical — effectively absent from the stream. 3 plays in the trailing 18 months (3 lifetime), last on 2026-07-13.
 
 **Session ties:** [[Cut Chemist]] · [[Jurassic 5]] · [[The Pharcyde]]
 

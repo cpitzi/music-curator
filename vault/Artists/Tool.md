@@ -3,19 +3,19 @@ type: "artist"
 category: "Rock"
 subcategory: "Metal"
 era: "1990-now"
-rotation: "current"
+rotation: "dormant"
 plays: 74
 last_played: "2026-03-09"
 followed_at: "2026-07-23"
 album_count: 6
-tags: ["artist", "rock", "rotation-current", "source-follow"]
+tags: ["artist", "rock", "rotation-dormant", "source-follow"]
 ---
 
 # Tool
 
 **Category:** Rock › [[Metal]]
 
-**Rotation:** current — still in play. 11 plays in the trailing 18 months (74 lifetime, 7 h), last on 2026-03-09.
+**Rotation:** dormant — played, but not lately. 1 play in the trailing 18 months (74 lifetime, 7 h), last on 2026-03-09.
 
 **By year:** 2019 ▄10 · 2020 ▂2 · 2021 ▄8 · 2022 ▁1 · 2023 ▇19 · 2024 █22 · 2025 ▅11 · 2026 ▁1
 

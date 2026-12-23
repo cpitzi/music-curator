@@ -3,8 +3,8 @@ type: "artist"
 category: "Electronic"
 era: "1990s-now"
 rotation: "current"
-plays: 391
-last_played: "2026-04-22"
+plays: 393
+last_played: "2026-10-24"
 followed_at: "2026-07-23"
 album_count: 3
 tags: ["artist", "electronic", "rotation-current", "source-follow"]
@@ -14,9 +14,9 @@ tags: ["artist", "electronic", "rotation-current", "source-follow"]
 
 **Category:** [[Electronic]]
 
-**Rotation:** current — still in play. 17 plays in the trailing 18 months (391 lifetime, 23 h), last on 2026-04-22.
+**Rotation:** current — still in play. 12 plays in the trailing 18 months (393 lifetime, 24 h), last on 2026-10-24.
 
-**By year:** 2018 ▃37 · 2019 ▂12 · 2020 ▃33 · 2021 ▅78 · 2022 █140 · 2023 ▄65 · 2024 ▁9 · 2025 ▁10 · 2026 ▁7
+**By year:** 2018 ▃37 · 2019 ▂12 · 2020 ▃33 · 2021 ▅78 · 2022 █140 · 2023 ▄65 · 2024 ▁9 · 2025 ▁10 · 2026 ▁9
 
 **Session ties:** [[N.E.R.D]]
 

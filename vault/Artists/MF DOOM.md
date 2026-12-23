@@ -13,7 +13,7 @@ tags: ["artist", "hip-hop", "rotation-historical"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (3 lifetime), last on 2025-03-19.
+**Rotation:** historical — effectively absent from the stream. 3 lifetime plays, none recent, last on 2025-03-19.
 
 **Session ties:** [[dangerdoom]] · [[Madvillain]] · [[The Herbaliser]] · [[Vast Aire]]
 

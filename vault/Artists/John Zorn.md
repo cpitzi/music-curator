@@ -3,8 +3,8 @@ type: "artist"
 category: "Avant-Garde & Experimental"
 era: "1980s-now"
 rotation: "current"
-plays: 275
-last_played: "2025-12-20"
+plays: 282
+last_played: "2026-11-29"
 followed_at: "2026-07-23"
 album_count: 17
 tags: ["artist", "avant-garde-experimental", "rotation-current", "source-follow"]
@@ -14,9 +14,9 @@ tags: ["artist", "avant-garde-experimental", "rotation-current", "source-follow"
 
 **Category:** [[Avant-Garde & Experimental]]
 
-**Rotation:** current — still in play. 163 plays in the trailing 18 months (275 lifetime, 19 h), last on 2025-12-20.
+**Rotation:** current — still in play. 116 plays in the trailing 18 months (282 lifetime, 19 h), last on 2026-11-29.
 
-**By year:** 2017 ▁1 · 2020 ▁1 · 2024 ▄90 · 2025 █183
+**By year:** 2017 ▁1 · 2020 ▁1 · 2024 ▄90 · 2025 █183 · 2026 ▁7
 
 **Session ties:** [[Bar Kokhba Sextet]] · [[Bill Frisell]] · [[Bill Laswell]] · [[Cracow Klezmer Band]] · [[Cyro Baptista]] · [[David Krakauer]] · [[Electric Masada]] · [[Fantômas]] · [[Greg Cohen]] · [[Herbie Hancock]] · [[Jeff Buckley]] · [[Joey Baron]] · [[John Zorn-Electric Masada]] · [[John Zorn-Masada Chamber Ensembles]] · [[Karsh Kale]] · [[Kenny Wollesen]] · [[Living Colour]] · [[Marc Ribot]] · [[Masada]] · [[Masada Quintet Featuring Joe Lovano]] · [[Medeski, Martin & Wood]] · [[Mike Patton]] · [[Mr. Bungle]] · [[Naked City]] · [[Pat Metheny]] · [[The Lounge Lizards]] · [[Trevor Dunn]]
 

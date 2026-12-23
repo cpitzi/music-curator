@@ -13,7 +13,7 @@ tags: ["artist", "electronic", "rotation-dormant"]
 
 **Category:** [[Electronic]]
 
-**Rotation:** dormant — played, but not lately. 6 plays in the trailing 18 months (19 lifetime, 1 h), last on 2025-01-23.
+**Rotation:** dormant — played, but not lately. 19 lifetime plays, none recent, last on 2025-01-23.
 
 **By year:** 2011 █6 · 2017 ▂1 · 2021 ▅3 · 2022 ▃2 · 2024 ▂1 · 2025 █6
 

@@ -3,18 +3,20 @@ type: "artist"
 category: "Hip-Hop"
 subcategory: "Underground"
 era: "1990s-now"
-rotation: "historical"
-plays: 7
-last_played: "2026-06-25"
+rotation: "dormant"
+plays: 10
+last_played: "2026-10-25"
 album_count: 1
-tags: ["artist", "hip-hop", "rotation-historical"]
+tags: ["artist", "hip-hop", "rotation-dormant"]
 ---
 
 # Jurassic 5
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 2 plays in the trailing 18 months (7 lifetime), last on 2026-06-25.
+**Rotation:** dormant — played, but not lately. 5 plays in the trailing 18 months (10 lifetime), last on 2026-10-25.
+
+**By year:** 2021 ▂1 · 2022 ▅3 · 2023 ▂1 · 2026 █5
 
 **Session ties:** [[Cut Chemist]] · [[Cut Chemist & Nu-Mark]] · [[Ozomatli]]
 

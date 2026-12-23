@@ -15,7 +15,7 @@ tags: ["artist", "country-americana", "rotation-dormant", "source-follow"]
 
 **Category:** Country & Americana › [[Bluegrass]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (141 lifetime, 8 h), last on 2026-03-14.
+**Rotation:** dormant — played, but not lately. 1 play in the trailing 18 months (141 lifetime, 8 h), last on 2026-03-14.
 
 **By year:** 2019 ▅26 · 2020 ▂4 · 2021 ▂6 · 2022 ▇44 · 2023 █50 · 2024 ▂8 · 2025 ▁2 · 2026 ▁1
 

@@ -2,20 +2,20 @@
 type: "artist"
 category: "Hip-Hop"
 subcategory: "Underground"
-rotation: "current"
+rotation: "dormant"
 plays: 74
 last_played: "2026-07-07"
 followed_at: "2026-07-23"
 source: "spotify-follow"
 album_count: 0
-tags: ["artist", "hip-hop", "rotation-current", "source-follow"]
+tags: ["artist", "hip-hop", "rotation-dormant", "source-follow"]
 ---
 
 # Prof
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** current — still in play. 16 plays in the trailing 18 months (74 lifetime, 3 h), last on 2026-07-07.
+**Rotation:** dormant — played, but not lately. 5 plays in the trailing 18 months (74 lifetime, 3 h), last on 2026-07-07.
 
 **By year:** 2021 █35 · 2022 ▅21 · 2023 ▁1 · 2024 ▁1 · 2025 ▃12 · 2026 ▂4
 

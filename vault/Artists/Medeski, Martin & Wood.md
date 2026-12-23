@@ -2,18 +2,18 @@
 type: "artist"
 category: "Jazz"
 era: "1990s-now"
-rotation: "current"
+rotation: "dormant"
 plays: 39
 last_played: "2026-06-24"
 album_count: 2
-tags: ["artist", "jazz", "rotation-current"]
+tags: ["artist", "jazz", "rotation-dormant"]
 ---
 
 # Medeski, Martin & Wood
 
 **Category:** [[Jazz]]
 
-**Rotation:** current — still in play. 12 plays in the trailing 18 months (39 lifetime, 3 h), last on 2026-06-24.
+**Rotation:** dormant — played, but not lately. 7 plays in the trailing 18 months (39 lifetime, 3 h), last on 2026-06-24.
 
 **By year:** 2020 █14 · 2021 ▄6 · 2022 ▁1 · 2024 ▄6 · 2025 ▃5 · 2026 ▅7
 

@@ -3,18 +3,20 @@ type: "artist"
 category: "Hip-Hop"
 subcategory: "Underground"
 era: "2000s"
-rotation: "historical"
-plays: 7
-last_played: "2026-06-24"
+rotation: "current"
+plays: 12
+last_played: "2026-11-21"
 album_count: 1
-tags: ["artist", "hip-hop", "rotation-historical"]
+tags: ["artist", "hip-hop", "rotation-current"]
 ---
 
 # Deltron 3030
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 6 plays in the trailing 18 months (7 lifetime), last on 2026-06-24.
+**Rotation:** current — still in play. 11 plays in the trailing 18 months (12 lifetime, 1 h), last on 2026-11-21.
+
+**By year:** 2022 ▂1 · 2025 ▃2 · 2026 █9
 
 **Session ties:** [[Dan the Automator]] · [[Handsome Boy Modeling School]]
 

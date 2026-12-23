@@ -14,7 +14,7 @@ tags: ["artist", "hip-hop", "rotation-historical"]
 
 **Category:** Hip-Hop › [[Mainstream]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (8 lifetime), last on 2025-06-01.
+**Rotation:** historical — effectively absent from the stream. 8 lifetime plays, none recent, last on 2025-06-01.
 
 ## Albums (3)
 - Aquemini

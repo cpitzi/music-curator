@@ -13,7 +13,7 @@ A taste map of the collection. Open the **graph view** (Ctrl/Cmd-G): every artis
 - **13** top-level categories · **25** subcategories
 - **44** collaboration edges · **447** session-tie edges (shared personnel)
 - **0** in the untagged [[Reservoir]]
-- **54** current · **85** dormant · **434** historical in [[Rotation]]
+- **54** current · **95** dormant · **424** historical in [[Rotation]]
 - **916** recordings in seeded full discographies ([[Aesop Rock]], [[John Zorn]], [[Talking Heads]], [[Tom Waits]])
 
 ## Start here

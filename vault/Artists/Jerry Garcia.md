@@ -2,18 +2,20 @@
 type: "artist"
 category: "Country & Americana"
 subcategory: "Newgrass"
-rotation: "historical"
-plays: 5
-last_played: "2025-04-19"
+rotation: "current"
+plays: 24
+last_played: "2026-10-08"
 album_count: 0
-tags: ["artist", "country-americana", "rotation-historical"]
+tags: ["artist", "country-americana", "rotation-current"]
 ---
 
 # Jerry Garcia
 
 **Category:** Country & Americana › [[Newgrass]]
 
-**Rotation:** historical — effectively absent from the stream. 4 plays in the trailing 18 months (5 lifetime), last on 2025-04-19.
+**Rotation:** current — still in play. 19 plays in the trailing 18 months (24 lifetime, 2 h), last on 2026-10-08.
+
+**By year:** 2022 ▁1 · 2025 ▂4 · 2026 █19
 
 **Session ties:** [[Grateful Dead]] · [[Jerry Garcia & David Grisman]] · [[Jerry Garcia-David Grisman-Tony Rice]] · [[Old & In the Way]]
 

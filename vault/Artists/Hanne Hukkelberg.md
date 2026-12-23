@@ -14,7 +14,7 @@ tags: ["artist", "pop", "rotation-historical"]
 
 **Category:** Pop › [[Art-Pop & New Wave]]
 
-**Rotation:** historical — effectively absent from the stream. 7 plays in the trailing 18 months (7 lifetime), last on 2025-05-01.
+**Rotation:** historical — effectively absent from the stream. 7 lifetime plays, none recent, last on 2025-05-01.
 
 ## Albums (3)
 - Blood From A Stone

@@ -2,8 +2,8 @@
 type: "artist"
 category: "World"
 rotation: "historical"
-plays: 1
-last_played: "2026-01-25"
+plays: 3
+last_played: "2026-07-12"
 followed_at: "2026-07-23"
 source: "spotify-follow"
 album_count: 0
@@ -14,7 +14,7 @@ tags: ["artist", "world", "rotation-historical", "source-follow"]
 
 **Category:** [[World]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (1 lifetime), last on 2026-01-25.
+**Rotation:** historical — effectively absent from the stream. 3 plays in the trailing 18 months (3 lifetime), last on 2026-07-12.
 
 **Session ties:** [[John Zorn]] · [[John Zorn-Masada Chamber Ensembles]] · [[The Klezmatics]]
 

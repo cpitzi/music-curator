@@ -14,7 +14,7 @@ tags: ["artist", "avant-garde-experimental", "rotation-dormant", "source-follow"
 
 **Category:** [[Avant-Garde & Experimental]]
 
-**Rotation:** dormant — played, but not lately. 1 play in the trailing 18 months (21 lifetime, 1 h), last on 2025-05-10.
+**Rotation:** dormant — played, but not lately. 21 lifetime plays, none recent, last on 2025-05-10.
 
 **By year:** 2017 ▁1 · 2024 █19 · 2025 ▁1
 

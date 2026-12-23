@@ -4,8 +4,8 @@ category: "Rock"
 subcategory: "Indie & Alternative"
 era: "1990s"
 rotation: "historical"
-plays: 7
-last_played: "2025-06-21"
+plays: 9
+last_played: "2026-07-13"
 album_count: 3
 tags: ["artist", "rock", "rotation-historical"]
 ---
@@ -14,7 +14,7 @@ tags: ["artist", "rock", "rotation-historical"]
 
 **Category:** Rock › [[Indie & Alternative]]
 
-**Rotation:** historical — effectively absent from the stream. 4 plays in the trailing 18 months (7 lifetime), last on 2025-06-21.
+**Rotation:** historical — effectively absent from the stream. 2 plays in the trailing 18 months (9 lifetime), last on 2026-07-13.
 
 ## Albums (3)
 - Life 'n Perspective of a Genuine Crossover Disc 1

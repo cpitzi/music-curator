@@ -3,18 +3,18 @@ type: "artist"
 category: "Rock"
 subcategory: "Indie & Alternative"
 era: "1980s-now"
-rotation: "current"
+rotation: "dormant"
 plays: 24
 last_played: "2026-04-26"
 album_count: 2
-tags: ["artist", "rock", "rotation-current"]
+tags: ["artist", "rock", "rotation-dormant"]
 ---
 
 # Red Hot Chili Peppers
 
 **Category:** Rock › [[Indie & Alternative]]
 
-**Rotation:** current — still in play. 14 plays in the trailing 18 months (24 lifetime, 1 h), last on 2026-04-26.
+**Rotation:** dormant — played, but not lately. 9 plays in the trailing 18 months (24 lifetime, 1 h), last on 2026-04-26.
 
 **By year:** 2022 ▇7 · 2023 ▄3 · 2025 ▆6 · 2026 █8
 

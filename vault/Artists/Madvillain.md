@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Underground"
 era: "2004"
 rotation: "historical"
-plays: 1
-last_played: "2023-02-14"
+plays: 2
+last_played: "2026-10-12"
 album_count: 1
 tags: ["artist", "hip-hop", "rotation-historical"]
 ---
@@ -14,7 +14,7 @@ tags: ["artist", "hip-hop", "rotation-historical"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 1 lifetime play, none recent, last on 2023-02-14.
+**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (2 lifetime), last on 2026-10-12.
 
 **Session ties:** [[dangerdoom]] · [[Lootpack]] · [[Madlib]] · [[MF DOOM]] · [[Quasimoto]]
 

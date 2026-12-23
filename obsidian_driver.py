@@ -803,6 +803,8 @@ def build_vault(inventory, out_dir, include_discarded=False, credits=None,
         as_of = (smeta.get("newest_play") or "")[:10]
         floor = smeta.get("current_min_recent_plays", 10)
         months = smeta.get("recent_months", 18)
+        topped_up = (", topped up with plays from the Account data export"
+                     if smeta.get("supplement") else "")
         in_rotation = [e for e in stream_only if e.get("recent_plays", 0) >= floor]
         dormant_anchors = []
         for name, rec in active.items():
@@ -826,7 +828,7 @@ def build_vault(inventory, out_dir, include_discarded=False, credits=None,
             "*historical* taste artifact; streaming shows what is *currently* in "
             "play, and the two do not fully overlap. Every artist carries a "
             "`rotation` class derived from the Spotify Extended Streaming "
-            f"History export (as of **{as_of}**):", "",
+            f"History export{topped_up} (as of **{as_of}**):", "",
             f"- **current** — {floor}+ plays in the trailing {months} months",
             f"- **dormant** — streamed at some point, but under that bar lately",
             "- **historical** — in the collection, effectively absent from the "

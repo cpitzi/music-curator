@@ -2,8 +2,8 @@
 type: "artist"
 category: "Jazz"
 rotation: "current"
-plays: 115
-last_played: "2026-04-04"
+plays: 122
+last_played: "2026-12-17"
 followed_at: "2026-07-23"
 source: "spotify-follow"
 album_count: 0
@@ -14,8 +14,8 @@ tags: ["artist", "jazz", "rotation-current", "source-follow"]
 
 **Category:** [[Jazz]]
 
-**Rotation:** current — still in play. 115 plays in the trailing 18 months (115 lifetime, 8 h), last on 2026-04-04.
+**Rotation:** current — still in play. 80 plays in the trailing 18 months (122 lifetime, 9 h), last on 2026-12-17.
 
-**By year:** 2025 █112 · 2026 ▁3
+**By year:** 2025 █112 · 2026 ▂10
 
 **Followed:** on Spotify — backfilled, observed as of 2026-07-23 (original follow date and trigger song unknown).

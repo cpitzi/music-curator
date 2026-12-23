@@ -2,20 +2,20 @@
 type: "artist"
 category: "Country & Americana"
 era: "1986-now"
-rotation: "dormant"
-plays: 15
-last_played: "2026-04-08"
+rotation: "current"
+plays: 21
+last_played: "2026-12-01"
 album_count: 6
-tags: ["artist", "country-americana", "rotation-dormant"]
+tags: ["artist", "country-americana", "rotation-current"]
 ---
 
 # Steve Earle
 
 **Category:** [[Country & Americana]]
 
-**Rotation:** dormant — played, but not lately. 8 plays in the trailing 18 months (15 lifetime, 1 h), last on 2026-04-08.
+**Rotation:** current — still in play. 14 plays in the trailing 18 months (21 lifetime, 1 h), last on 2026-12-01.
 
-**By year:** 2021 ▆6 · 2022 ▂1 · 2026 █8
+**By year:** 2021 ▄6 · 2022 ▁1 · 2026 █14
 
 **Session ties:** [[Del McCoury]] · [[Emmylou Harris]] · [[Jerry Douglas]] · [[Lucinda Williams]] · [[Steve Earle & The Dukes]] · [[Steve Earle & The Dukes (& Duchesses)]] · [[Steve Earle-The Del McCoury Band]] · [[Tim O'Brien]]
 

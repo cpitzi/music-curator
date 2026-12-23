@@ -3,18 +3,20 @@ type: "artist"
 category: "Hip-Hop"
 subcategory: "Underground"
 era: "2000s"
-rotation: "historical"
-plays: 9
-last_played: "2024-12-12"
+rotation: "dormant"
+plays: 11
+last_played: "2026-11-21"
 album_count: 1
-tags: ["artist", "hip-hop", "rotation-historical"]
+tags: ["artist", "hip-hop", "rotation-dormant"]
 ---
 
 # dangerdoom
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 9 lifetime plays, none recent, last on 2024-12-12.
+**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (11 lifetime), last on 2026-11-21.
+
+**By year:** 2024 █9 · 2026 ▃2
 
 **Session ties:** [[Danger Mouse & Daniele Luppi]] · [[Gnarls Barkley]] · [[Madvillain]] · [[MF DOOM]] · [[Talib Kweli]]
 

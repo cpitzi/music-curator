@@ -3,6 +3,8 @@ type: "artist"
 category: "Country & Americana"
 subcategory: "Bluegrass"
 rotation: "historical"
+plays: 2
+last_played: "2026-10-08"
 album_count: 1
 tags: ["artist", "country-americana", "rotation-historical"]
 ---
@@ -11,7 +13,7 @@ tags: ["artist", "country-americana", "rotation-historical"]
 
 **Category:** Country & Americana › [[Bluegrass]]
 
-**Rotation:** historical — never streamed.
+**Rotation:** historical — effectively absent from the stream. 2 plays in the trailing 18 months (2 lifetime), last on 2026-10-08.
 
 **Session ties:** [[Groovegrass]] · [[Jerry Douglas]] · [[Leftover Salmon]] · [[Steve Earle]] · [[Steve Earle-The Del McCoury Band]]
 

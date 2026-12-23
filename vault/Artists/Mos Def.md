@@ -14,7 +14,7 @@ tags: ["artist", "hip-hop", "rotation-dormant"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** dormant — played, but not lately. 9 plays in the trailing 18 months (30 lifetime, 1 h), last on 2026-06-20.
+**Rotation:** dormant — played, but not lately. 8 plays in the trailing 18 months (30 lifetime, 1 h), last on 2026-06-20.
 
 **By year:** 2021 ▃2 · 2022 █9 · 2023 █9 · 2024 ▂1 · 2025 ▇8 · 2026 ▂1
 

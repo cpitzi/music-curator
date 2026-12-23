@@ -13,7 +13,7 @@ tags: ["artist", "soul-funk-r-b", "rotation-historical"]
 
 **Category:** [[Soul, Funk & R&B]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (3 lifetime), last on 2025-06-01.
+**Rotation:** historical — effectively absent from the stream. 3 lifetime plays, none recent, last on 2025-06-01.
 
 ## Albums (1)
 - Back To Black [Explicit]

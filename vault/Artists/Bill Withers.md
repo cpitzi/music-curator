@@ -13,7 +13,7 @@ tags: ["artist", "soul-funk-r-b", "rotation-dormant"]
 
 **Category:** [[Soul, Funk & R&B]]
 
-**Rotation:** dormant — played, but not lately. 5 plays in the trailing 18 months (25 lifetime, 1 h), last on 2026-06-06.
+**Rotation:** dormant — played, but not lately. 3 plays in the trailing 18 months (25 lifetime, 1 h), last on 2026-06-06.
 
 **By year:** 2017 ▆4 · 2018 ▅3 · 2019 ▅3 · 2020 █6 · 2022 ▃2 · 2024 ▃2 · 2025 ▅3 · 2026 ▃2
 

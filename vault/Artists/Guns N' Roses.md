@@ -14,7 +14,7 @@ tags: ["artist", "rock", "rotation-dormant"]
 
 **Category:** Rock › [[Classic Rock]]
 
-**Rotation:** dormant — played, but not lately. 4 plays in the trailing 18 months (15 lifetime, 1 h), last on 2025-06-05.
+**Rotation:** dormant — played, but not lately. 15 lifetime plays, none recent, last on 2025-06-05.
 
 **By year:** 2021 █11 · 2025 ▄4
 

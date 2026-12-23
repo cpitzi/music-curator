@@ -3,8 +3,8 @@ type: "artist"
 category: "Folk & Singer-Songwriter"
 era: "2000s-now"
 rotation: "historical"
-plays: 8
-last_played: "2020-09-15"
+plays: 9
+last_played: "2026-07-13"
 album_count: 3
 tags: ["artist", "folk-singer-songwriter", "rotation-historical"]
 ---
@@ -13,7 +13,7 @@ tags: ["artist", "folk-singer-songwriter", "rotation-historical"]
 
 **Category:** [[Folk & Singer-Songwriter]]
 
-**Rotation:** historical — effectively absent from the stream. 8 lifetime plays, none recent, last on 2020-09-15.
+**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (9 lifetime, 1 h), last on 2026-07-13.
 
 ## Albums (3)
 - Come On Feel The Illinoise!

@@ -13,7 +13,7 @@ tags: ["artist", "rock", "rotation-historical"]
 
 **Category:** Rock › [[Indie & Alternative]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (2 lifetime), last on 2025-02-02.
+**Rotation:** historical — effectively absent from the stream. 2 lifetime plays, none recent, last on 2025-02-02.
 
 > sole canon — passes canon-tolerance test
 

@@ -14,7 +14,7 @@ tags: ["artist", "pop", "rotation-historical"]
 
 **Category:** Pop › [[Indie & Synth-Pop]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (1 lifetime), last on 2025-06-29.
+**Rotation:** historical — effectively absent from the stream. 1 lifetime play, none recent, last on 2025-06-29.
 
 ## Albums (1)
 - Give Up

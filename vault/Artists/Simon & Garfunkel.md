@@ -13,7 +13,7 @@ tags: ["artist", "folk-singer-songwriter", "rotation-dormant"]
 
 **Category:** [[Folk & Singer-Songwriter]]
 
-**Rotation:** dormant — played, but not lately. 8 plays in the trailing 18 months (40 lifetime, 2 h), last on 2025-04-19.
+**Rotation:** dormant — played, but not lately. 40 lifetime plays, none recent, last on 2025-04-19.
 
 **By year:** 2018 █32 · 2025 ▃8
 

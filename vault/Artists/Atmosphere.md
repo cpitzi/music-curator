@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Underground"
 era: "1997-now"
 rotation: "historical"
-plays: 8
-last_played: "2026-02-11"
+plays: 9
+last_played: "2026-07-13"
 followed_at: "2026-07-23"
 album_count: 2
 tags: ["artist", "hip-hop", "rotation-historical", "source-follow"]
@@ -15,7 +15,7 @@ tags: ["artist", "hip-hop", "rotation-historical", "source-follow"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** historical — effectively absent from the stream. 3 plays in the trailing 18 months (8 lifetime), last on 2026-02-11.
+**Rotation:** historical — effectively absent from the stream. 4 plays in the trailing 18 months (9 lifetime), last on 2026-07-13.
 
 **Session ties:** [[Illogic]]
 

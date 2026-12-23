@@ -13,7 +13,7 @@ tags: ["artist", "country-americana", "rotation-dormant"]
 
 **Category:** [[Country & Americana]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (27 lifetime, 2 h), last on 2025-04-20.
+**Rotation:** dormant — played, but not lately. 27 lifetime plays, none recent, last on 2025-04-20.
 
 **By year:** 2019 █23 · 2020 ▁1 · 2023 ▁1 · 2025 ▂2
 

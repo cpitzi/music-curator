@@ -13,7 +13,7 @@ tags: ["artist", "pop", "rotation-historical"]
 
 **Category:** [[Pop]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (9 lifetime, 1 h), last on 2025-06-29.
+**Rotation:** historical — effectively absent from the stream. 9 lifetime plays, none recent, last on 2025-06-29.
 
 **Session ties:** [[Stevie Wonder]]
 

@@ -5,7 +5,7 @@ tags: ["moc", "rotation"]
 
 # Rotation
 
-The **listening lens** over the collection. The shelf is a *historical* taste artifact; streaming shows what is *currently* in play, and the two do not fully overlap. Every artist carries a `rotation` class derived from the Spotify Extended Streaming History export (as of **2026-07-11**):
+The **listening lens** over the collection. The shelf is a *historical* taste artifact; streaming shows what is *currently* in play, and the two do not fully overlap. Every artist carries a `rotation` class derived from the Spotify Extended Streaming History export, topped up with plays from the Account data export (as of **2026-12-22**):
 
 - **current** — 10+ plays in the trailing 18 months
 - **dormant** — streamed at some point, but under that bar lately
@@ -16,43 +16,46 @@ Open the **graph view** with the `rotation` preset to see these colors laid over
 ## By the numbers
 
 - **54** current — still in play
-- **85** dormant — played, but not lately
-- **434** historical — effectively absent from the stream
+- **95** dormant — played, but not lately
+- **424** historical — effectively absent from the stream
 
 ## Current (54)
 
 Artists the collection has roots in that are still in play.
 
 - [[A Tribe Called Quest]]
-- [[AC-DC]]
 - [[Aesop Rock]]
 - [[Andrew Bird]]
 - [[Bad Bunny]]
 - [[Blockhead]]
+- [[Bonobo]]
 - [[Brad Mehldau]]
 - [[BUSDRIVER]]
 - [[Clutch]]
 - [[Daft Punk]]
 - [[De La Soul]]
 - [[Death From Above 1979]]
+- [[Deltron 3030]]
 - [[Ella Fitzgerald]]
-- [[Fishbone]]
 - [[Grateful Dead]]
+- [[Greydon Square]]
 - [[Hail Mary Mallon]]
+- [[Handsome Boy Modeling School]]
 - [[Hemlock Ernst]]
 - [[Herbie Hancock]]
+- [[Hieroglyphics]]
 - [[Homeboy Sandman]]
 - [[Iron & Wine]]
 - [[Ishmael Ensemble]]
 - [[Jaco Pastorius]]
 - [[Jamiroquai]]
+- [[Jerry Garcia]]
 - [[John Coltrane]]
 - [[John Zorn]]
 - [[Jonah Tolchin]]
 - [[Kenny Segal]]
 - [[Led Zeppelin]]
 - [[Lice]]
-- [[Medeski, Martin & Wood]]
 - [[Miles Davis]]
 - [[Modest Mouse]]
 - [[Nat King Cole]]
@@ -63,26 +66,24 @@ Artists the collection has roots in that are still in play.
 - [[Polyphia]]
 - [[Portico Quartet]]
 - [[Primus]]
-- [[Prof]]
-- [[Red Hot Chili Peppers]]
 - [[Rjd2]]
+- [[Steve Earle]]
 - [[Stevie Wonder]]
 - [[The Beatles]]
 - [[The Budos Band]]
-- [[The Pogues]]
-- [[Thievery Corporation]]
 - [[Tingvall Trio]]
 - [[Tom Waits]]
 - [[Tony Bennett]]
-- [[Tool]]
+- [[Vince Staples]]
 - [[Willie Nelson]]
 - [[Zero 7]]
 
-## Dormant (85)
+## Dormant (95)
 
 Streamed, but not lately — the re-entry candidates.
 
 - [[A Perfect Circle]]
+- [[AC-DC]]
 - [[Alison Krauss & Union Station]]
 - [[Antipop Consortium]]
 - [[Baths]]
@@ -99,17 +100,20 @@ Streamed, but not lately — the re-entry candidates.
 - [[Chris Stapleton]]
 - [[Creedence Clearwater Revival]]
 - [[Curtis Mayfield]]
+- [[dangerdoom]]
 - [[David Byrne]]
 - [[DJ Krush]]
 - [[Django Reinhardt]]
 - [[DMX]]
+- [[El-P]]
 - [[Eric B & Rakim]]
 - [[Fischerspooner]]
+- [[Fishbone]]
 - [[Godspeed You! Black Emperor]]
 - [[GRiZ]]
 - [[Grizzly Bear]]
 - [[Guns N' Roses]]
-- [[Handsome Boy Modeling School]]
+- [[Hiromi]]
 - [[IAMX]]
 - [[Imogen Heap]]
 - [[Jackie McLean]]
@@ -117,10 +121,12 @@ Streamed, but not lately — the re-entry candidates.
 - [[Jimi Hendrix]]
 - [[Joey Eppard]]
 - [[Johnny Cash]]
+- [[Jurassic 5]]
 - [[Louis Armstrong]]
 - [[Marc Ribot]]
 - [[Mark Knopfler]]
 - [[Mastodon]]
+- [[Medeski, Martin & Wood]]
 - [[Mos Def]]
 - [[Mr. Bungle]]
 - [[MuteMath]]
@@ -132,10 +138,12 @@ Streamed, but not lately — the re-entry candidates.
 - [[Phish]]
 - [[Plaid]]
 - [[Prefuse 73]]
+- [[Prof]]
 - [[Radiohead]]
 - [[Rage Against the Machine]]
 - [[Ratatat]]
 - [[Ray Charles]]
+- [[Red Hot Chili Peppers]]
 - [[Regina Spektor]]
 - [[Rush]]
 - [[Sam Cooke]]
@@ -146,7 +154,6 @@ Streamed, but not lately — the re-entry candidates.
 - [[St. Paul & The Broken Bones]]
 - [[Steely Dan]]
 - [[Stereolab]]
-- [[Steve Earle]]
 - [[Sturgill Simpson]]
 - [[Talking Heads]]
 - [[Tarbox Ramblers]]
@@ -159,66 +166,69 @@ Streamed, but not lately — the re-entry candidates.
 - [[The Mars Volta]]
 - [[The Motet]]
 - [[The Pharcyde]]
+- [[The Pogues]]
 - [[The Rolling Stones]]
 - [[The Seldom Scene]]
 - [[The Steeldrivers]]
 - [[The Sword]]
+- [[Thievery Corporation]]
 - [[Tim O'Brien]]
+- [[Tool]]
 - [[Trombone Shorty]]
 - [[Twelve Foot Ninja]]
 - [[Vince Guaraldi]]
 
-## Historical (434)
+## Historical (424)
 
 Owned but effectively unstreamed — too many to list; browse them with the `rotation` graph preset or the `#rotation-historical` tag.
 
-## In rotation, no collection roots (318)
+## In rotation, no collection roots (241)
 
 Artists above the current-rotation bar that the collection has **no** albums by — the exploration worklist, and the sharpest signal the streaming layer produces. Not wikilinked: they are not in the collection, so they are not nodes.
 
-- **314** recent plays — Puppy Songs
-- **221** recent plays — Frédéric Chopin
-- **190** recent plays — Deca
-- **173** recent plays — billy woods
-- **161** recent plays — Johann Sebastian Bach
-- **156** recent plays — Claude Debussy
-- **117** recent plays — Ludovico Einaudi
-- **98** recent plays — Johannes Brahms
-- **97** recent plays — Camille Saint-Saëns
-- **94** recent plays — Stephan Moccio
-- **94** recent plays — Dark Time Sunshine
-- **92** recent plays — Charlie Parker
-- **82** recent plays — Dusty Douglas
-- **76** recent plays — Armand Hammer
-- **75** recent plays — Max Richter
-- **73** recent plays — Shad
-- **71** recent plays — Erik Satie
-- **68** recent plays — Preservation
-- **67** recent plays — Gabriel Fauré
-- **65** recent plays — Malibu Ken
-- **64** recent plays — Danger Mouse
-- **63** recent plays — Jules Massenet
-- **60** recent plays — Kidz Bop Kids
-- **60** recent plays — Wolfgang Amadeus Mozart
-- **59** recent plays — Glass Trio
-- **59** recent plays — Gabríel Ólafs
-- **56** recent plays — Rerose
-- **55** recent plays — Robert Schumann
-- **53** recent plays — TOBACCO
-- **51** recent plays — Pietro Mascagni
-- **50** recent plays — Imagine Dragons
-- **50** recent plays — Dire Straits
-- **50** recent plays — Twi Shorts
-- **48** recent plays — Gustav Mahler
-- **47** recent plays — Franz Liszt
-- **47** recent plays — Rob Sonic
-- **44** recent plays — clipping.
-- **43** recent plays — Jean-Philippe Rameau
-- **43** recent plays — Bruno Mars
-- **43** recent plays — Arnold Schoenberg
-- *…and 278 more below the top 40.*
+- **345** recent plays — Deca
+- **251** recent plays — Puppy Songs
+- **221** recent plays — billy woods
+- **198** recent plays — Frédéric Chopin
+- **131** recent plays — Dark Time Sunshine
+- **119** recent plays — Danger Mouse
+- **113** recent plays — Open Mike Eagle
+- **109** recent plays — Napoleon Da Legend
+- **105** recent plays — Johann Sebastian Bach
+- **94** recent plays — Charlie Parker
+- **92** recent plays — Armand Hammer
+- **86** recent plays — Malibu Ken
+- **81** recent plays — Shad
+- **78** recent plays — Preservation
+- **73** recent plays — Brother Ali
+- **70** recent plays — Dusty Douglas
+- **67** recent plays — TOBACCO
+- **66** recent plays — Rob Sonic
+- **63** recent plays — Rerose
+- **59** recent plays — clipping.
+- **55** recent plays — Ludovico Einaudi
+- **54** recent plays — Imagine Dragons
+- **53** recent plays — Yussef Dayes
+- **51** recent plays — Dire Straits
+- **51** recent plays — Twi Shorts
+- **49** recent plays — Camille Saint-Saëns
+- **47** recent plays — Claude Debussy
+- **45** recent plays — Funkadelic
+- **45** recent plays — Snick Foley
+- **44** recent plays — Misted Minds
+- **42** recent plays — Bruno Mars
+- **42** recent plays — R.A.P. Ferreira
+- **42** recent plays — Solace Sonique
+- **39** recent plays — Kidz Bop Kids
+- **39** recent plays — sweetHz
+- **38** recent plays — George Frideric Handel
+- **37** recent plays — Ludwig van Beethoven
+- **36** recent plays — Glass Trio
+- **36** recent plays — The Binaural Monk
+- **35** recent plays — Thelonious Monk
+- *…and 201 more below the top 40.*
 
-## Anchors off the rotation (41)
+## Anchors off the rotation (42)
 
 Deep shelf presence, absent from current play — the other half of the gap. Sorted by shelf weight.
 
@@ -226,9 +236,10 @@ Deep shelf presence, absent from current play — the other half of the gap. Sor
 |---|---:|---|---|
 | [[The Clash]] | 18 | historical | 2023-03-25 |
 | [[Phish]] | 15 | dormant | 2026-06-01 |
-| [[Ray Charles]] | 12 | dormant | 2025-12-11 |
+| [[Ray Charles]] | 12 | dormant | 2026-07-13 |
+| [[Thievery Corporation]] | 11 | dormant | 2026-06-23 |
 | [[Imogen Heap]] | 10 | dormant | 2018-06-10 |
-| [[Illogic]] | 9 | historical | never |
+| [[Illogic]] | 9 | historical | 2026-07-13 |
 | [[Sam Cooke]] | 9 | dormant | 2024-06-08 |
 | [[16 Horsepower]] | 8 | historical | never |
 | [[Beth Orton]] | 8 | historical | never |
@@ -241,9 +252,9 @@ Deep shelf presence, absent from current play — the other half of the gap. Sor
 | [[Deftones]] | 6 | historical | 2025-11-07 |
 | [[Jeff Buckley]] | 6 | historical | never |
 | [[Phil & Phriends]] | 6 | historical | never |
-| [[Steve Earle]] | 6 | dormant | 2026-04-08 |
 | [[Sting]] | 6 | historical | 2023-06-25 |
 | [[The Magnetic Fields]] | 6 | dormant | 2021-07-25 |
+| [[Tool]] | 6 | dormant | 2026-03-09 |
 | [[Built to Spill]] | 5 | historical | 2024-11-24 |
 | [[Béla Fleck & the Flecktones]] | 5 | historical | never |
 | [[Cat Power]] | 5 | historical | never |
@@ -255,7 +266,7 @@ Deep shelf presence, absent from current play — the other half of the gap. Sor
 | [[Bar Kokhba Sextet]] | 4 | historical | never |
 | [[Billy Bragg]] | 4 | historical | never |
 | [[David Gray]] | 4 | historical | never |
-| [[Death Cab for Cutie]] | 4 | historical | 2020-08-07 |
+| [[Death Cab for Cutie]] | 4 | historical | 2026-10-11 |
 | [[Feist]] | 4 | historical | 2021-09-06 |
 | [[Jackie McLean]] | 4 | dormant | 2024-11-20 |
 | [[Morphine]] | 4 | historical | 2019-03-24 |

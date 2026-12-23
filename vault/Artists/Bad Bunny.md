@@ -14,7 +14,7 @@ tags: ["artist", "latin", "rotation-current", "source-follow"]
 
 **Category:** [[Latin]]
 
-**Rotation:** current — still in play. 36 plays in the trailing 18 months (36 lifetime, 2 h), last on 2026-02-11.
+**Rotation:** current — still in play. 34 plays in the trailing 18 months (36 lifetime, 2 h), last on 2026-02-11.
 
 **By year:** 2025 ▁2 · 2026 █34
 

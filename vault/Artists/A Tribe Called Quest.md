@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Golden Age"
 era: "1990s"
 rotation: "current"
-plays: 55
-last_played: "2026-07-01"
+plays: 64
+last_played: "2026-10-31"
 album_count: 1
 tags: ["artist", "hip-hop", "rotation-current"]
 ---
@@ -14,9 +14,9 @@ tags: ["artist", "hip-hop", "rotation-current"]
 
 **Category:** Hip-Hop › [[Golden Age]]
 
-**Rotation:** current — still in play. 15 plays in the trailing 18 months (55 lifetime, 3 h), last on 2026-07-01.
+**Rotation:** current — still in play. 23 plays in the trailing 18 months (64 lifetime, 3 h), last on 2026-10-31.
 
-**By year:** 2017 ▄4 · 2019 █10 · 2020 ▂2 · 2021 ▄4 · 2022 ▆7 · 2023 ▃3 · 2024 █10 · 2025 █10 · 2026 ▅5
+**By year:** 2017 ▃4 · 2019 ▆10 · 2020 ▂2 · 2021 ▃4 · 2022 ▅7 · 2023 ▃3 · 2024 ▆10 · 2025 ▆10 · 2026 █14
 
 **Session ties:** [[Fu-Schnickens]]
 

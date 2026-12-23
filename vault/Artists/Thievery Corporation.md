@@ -3,18 +3,18 @@ type: "artist"
 category: "Electronic"
 subcategory: "Trip-Hop & Downtempo"
 era: "1995-now"
-rotation: "current"
+rotation: "dormant"
 plays: 59
 last_played: "2026-06-23"
 album_count: 11
-tags: ["artist", "electronic", "rotation-current"]
+tags: ["artist", "electronic", "rotation-dormant"]
 ---
 
 # Thievery Corporation
 
 **Category:** Electronic › [[Trip-Hop & Downtempo]]
 
-**Rotation:** current — still in play. 38 plays in the trailing 18 months (59 lifetime, 4 h), last on 2026-06-23.
+**Rotation:** dormant — played, but not lately. 3 plays in the trailing 18 months (59 lifetime, 4 h), last on 2026-06-23.
 
 **By year:** 2019 ▂6 · 2021 ▂3 · 2023 ▃12 · 2025 █35 · 2026 ▂3
 

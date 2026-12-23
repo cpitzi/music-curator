@@ -3,8 +3,8 @@ type: "artist"
 category: "Hip-Hop"
 subcategory: "Underground"
 rotation: "current"
-plays: 182
-last_played: "2026-07-11"
+plays: 485
+last_played: "2026-12-22"
 followed_at: "2026-07-23"
 source: "spotify-follow"
 album_count: 0
@@ -15,9 +15,9 @@ tags: ["artist", "hip-hop", "rotation-current", "source-follow"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** current — still in play. 182 plays in the trailing 18 months (182 lifetime, 9 h), last on 2026-07-11.
+**Rotation:** current — still in play. 485 plays in the trailing 18 months (485 lifetime, 23 h), last on 2026-12-22.
 
-**By year:** 2025 ▂19 · 2026 █163
+**By year:** 2025 ▁19 · 2026 █466
 
 **Session ties:** [[Aesop Rock]]
 

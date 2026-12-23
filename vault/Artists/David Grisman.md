@@ -3,6 +3,8 @@ type: "artist"
 category: "Country & Americana"
 subcategory: "Newgrass"
 rotation: "historical"
+plays: 3
+last_played: "2026-10-08"
 album_count: 1
 tags: ["artist", "country-americana", "rotation-historical"]
 ---
@@ -11,7 +13,7 @@ tags: ["artist", "country-americana", "rotation-historical"]
 
 **Category:** Country & Americana › [[Newgrass]]
 
-**Rotation:** historical — never streamed.
+**Rotation:** historical — effectively absent from the stream. 3 plays in the trailing 18 months (3 lifetime), last on 2026-10-08.
 
 **Session ties:** [[Béla Fleck]] · [[David Grisman Quintet]] · [[Jerry Garcia & David Grisman]] · [[Jerry Garcia-David Grisman-Tony Rice]] · [[Old & In the Way]] · [[Tony Rice Unit]]
 

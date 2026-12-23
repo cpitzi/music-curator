@@ -15,7 +15,7 @@ tags: ["artist", "hip-hop", "rotation-dormant", "source-follow"]
 
 **Category:** Hip-Hop › [[Mainstream]]
 
-**Rotation:** dormant — played, but not lately. 1 play in the trailing 18 months (97 lifetime, 6 h), last on 2025-02-02.
+**Rotation:** dormant — played, but not lately. 97 lifetime plays, none recent, last on 2025-02-02.
 
 **By year:** 2019 █67 · 2020 ▂7 · 2021 ▁2 · 2022 ▃17 · 2023 ▁1 · 2024 ▁2 · 2025 ▁1
 

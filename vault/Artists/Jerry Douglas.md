@@ -14,7 +14,7 @@ tags: ["artist", "country-americana", "rotation-historical"]
 
 **Category:** Country & Americana › [[Newgrass]]
 
-**Rotation:** historical — effectively absent from the stream. 1 play in the trailing 18 months (1 lifetime), last on 2025-04-17.
+**Rotation:** historical — effectively absent from the stream. 1 lifetime play, none recent, last on 2025-04-17.
 
 **Session ties:** [[Alison Krauss & Union Station]] · [[Bill Frisell]] · [[Béla Fleck]] · [[Béla Fleck & the Flecktones]] · [[Del McCoury]] · [[Eric Clapton And Steve Winwood]] · [[Groovegrass]] · [[Jerry Douglas_Russ Barenberg_Edgar Meyer]] · [[Leftover Salmon]] · [[Mumford & Sons]] · [[Paul Simon]] · [[Peter Rowan & Jerry Douglas]] · [[Russ Barenberg]] · [[Sam Bush]] · [[Steve Earle]] · [[Steve Earle-The Del McCoury Band]] · [[Strength in Numbers]] · [[Tim O'Brien]] · [[Trey Anastasio]] · [[Vishwa Mohan Bhatt-Jerry Douglas]]
 

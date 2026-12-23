@@ -14,7 +14,7 @@ tags: ["artist", "rock", "rotation-dormant"]
 
 **Category:** Rock › [[Indie & Alternative]]
 
-**Rotation:** dormant — played, but not lately. 3 plays in the trailing 18 months (24 lifetime, 1 h), last on 2025-09-14.
+**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (24 lifetime, 1 h), last on 2025-09-14.
 
 **By year:** 2017 ▃2 · 2018 ▄3 · 2019 ▃2 · 2020 ▄3 · 2023 ▄3 · 2024 █8 · 2025 ▄3
 

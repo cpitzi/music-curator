@@ -15,7 +15,7 @@ tags: ["artist", "hip-hop", "rotation-dormant", "source-follow"]
 
 **Category:** Hip-Hop › [[Turntablism & Beats]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (62 lifetime, 2 h), last on 2025-03-18.
+**Rotation:** dormant — played, but not lately. 62 lifetime plays, none recent, last on 2025-03-18.
 
 **By year:** 2012 ▁1 · 2017 ▇15 · 2018 █19 · 2019 ▄9 · 2021 ▄8 · 2022 ▄7 · 2024 ▁1 · 2025 ▂2
 

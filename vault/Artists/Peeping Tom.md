@@ -14,7 +14,7 @@ tags: ["artist", "electronic", "rotation-dormant"]
 
 **Category:** Electronic › [[Trip-Hop & Downtempo]]
 
-**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (22 lifetime, 1 h), last on 2025-04-27.
+**Rotation:** dormant — played, but not lately. 22 lifetime plays, none recent, last on 2025-04-27.
 
 **By year:** 2023 █20 · 2025 ▂2
 

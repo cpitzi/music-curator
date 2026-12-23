@@ -2,8 +2,8 @@
 type: "artist"
 category: "Avant-Garde & Experimental"
 rotation: "dormant"
-plays: 31
-last_played: "2024-10-16"
+plays: 33
+last_played: "2026-12-13"
 album_count: 0
 tags: ["artist", "avant-garde-experimental", "rotation-dormant"]
 ---
@@ -12,9 +12,9 @@ tags: ["artist", "avant-garde-experimental", "rotation-dormant"]
 
 **Category:** [[Avant-Garde & Experimental]]
 
-**Rotation:** dormant — played, but not lately. 31 lifetime plays, none recent, last on 2024-10-16.
+**Rotation:** dormant — played, but not lately. 2 plays in the trailing 18 months (33 lifetime, 2 h), last on 2026-12-13.
 
-**By year:** 2018 ▁1 · 2019 █24 · 2020 ▁1 · 2021 ▁1 · 2022 ▂3 · 2024 ▁1
+**By year:** 2018 ▁1 · 2019 █24 · 2020 ▁1 · 2021 ▁1 · 2022 ▂3 · 2024 ▁1 · 2026 ▂2
 
 **Session ties:** [[Bar Kokhba Sextet]] · [[Electric Masada]] · [[Eszter Balint]] · [[John Zorn]] · [[John Zorn-Electric Masada]] · [[John Zorn-Masada Chamber Ensembles]] · [[Marc Ribot Y los Cubanos Postizos]] · [[Marvin Pontiac]] · [[The Klezmatics]] · [[Tom Waits]] · [[Yerba Buena]]
 

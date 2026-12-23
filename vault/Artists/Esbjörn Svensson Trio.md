@@ -13,7 +13,7 @@ tags: ["artist", "jazz", "rotation-historical"]
 
 **Category:** [[Jazz]]
 
-**Rotation:** historical — effectively absent from the stream. 4 plays in the trailing 18 months (7 lifetime), last on 2025-12-07.
+**Rotation:** historical — effectively absent from the stream. 2 plays in the trailing 18 months (7 lifetime), last on 2025-12-07.
 
 ## Albums (1)
 - E.S.T. Live

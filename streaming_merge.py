@@ -67,8 +67,12 @@ def load_topup(account_dir, after):
 
     Account data stamps plays to the minute, so the comparison is by minute and
     strict: a play in the seam's own minute is already in the extended export.
+
+    Packages all unpack to the same numbered filenames, so a shorter new one can
+    leave an older file behind. Identical rows are therefore counted once.
     """
     rows = []
+    seen = set()
     seam = after[:16].replace("T", " ")
     for path in sorted(glob.glob(os.path.join(account_dir, "StreamingHistory_music_*.json"))):
         with open(path, encoding="utf-8") as fh:
@@ -78,6 +82,10 @@ def load_topup(account_dir, after):
                     continue
                 if (r.get("msPlayed") or 0) < QUALIFYING_MS or r["endTime"] <= seam:
                     continue
+                play = (r["endTime"], artist, r.get("trackName"), r["msPlayed"])
+                if play in seen:
+                    continue
+                seen.add(play)
                 rows.append((r["endTime"].replace(" ", "T") + ":00Z", artist, r["msPlayed"]))
     return rows
 
@@ -227,6 +235,8 @@ def main():
 
     if supplement:
         print(f"topped up with {supplement['plays']} Account data plays after {supplement['after']}")
+    elif args.account_dir:
+        print(f"no newer plays found in {args.account_dir}: extended history only")
     print(f"rotation: {dict(rotation_counts)}")
     print(f"\nCurrent rotation with no collection roots ({len(stream_only)} artists, top 25):")
     for e in stream_only[:25]:

@@ -5,7 +5,7 @@ tags: ["moc", "rotation"]
 
 # Rotation
 
-The **listening lens** over the collection. The shelf is a *historical* taste artifact; streaming shows what is *currently* in play, and the two do not fully overlap. Every artist carries a `rotation` class derived from the Spotify Extended Streaming History export, topped up with plays from the Account data export (as of **2026-12-22**):
+The **listening lens** over the collection. The shelf is a *historical* taste artifact; streaming shows what is *currently* in play, and the two do not fully overlap. Every artist carries a `rotation` class derived from the Spotify Extended Streaming History export (as of **2026-12-23**):
 
 - **current** — 10+ plays in the trailing 18 months
 - **dormant** — streamed at some point, but under that bar lately
@@ -182,7 +182,7 @@ Streamed, but not lately — the re-entry candidates.
 
 Owned but effectively unstreamed — too many to list; browse them with the `rotation` graph preset or the `#rotation-historical` tag.
 
-## In rotation, no collection roots (241)
+## In rotation, no collection roots (237)
 
 Artists above the current-rotation bar that the collection has **no** albums by — the exploration worklist, and the sharpest signal the streaming layer produces. Not wikilinked: they are not in the collection, so they are not nodes.
 
@@ -191,10 +191,10 @@ Artists above the current-rotation bar that the collection has **no** albums by 
 - **221** recent plays — billy woods
 - **198** recent plays — Frédéric Chopin
 - **131** recent plays — Dark Time Sunshine
-- **119** recent plays — Danger Mouse
-- **113** recent plays — Open Mike Eagle
-- **109** recent plays — Napoleon Da Legend
-- **105** recent plays — Johann Sebastian Bach
+- **121** recent plays — Danger Mouse
+- **114** recent plays — Open Mike Eagle
+- **110** recent plays — Napoleon Da Legend
+- **102** recent plays — Johann Sebastian Bach
 - **94** recent plays — Charlie Parker
 - **92** recent plays — Armand Hammer
 - **86** recent plays — Malibu Ken
@@ -208,11 +208,11 @@ Artists above the current-rotation bar that the collection has **no** albums by 
 - **59** recent plays — clipping.
 - **55** recent plays — Ludovico Einaudi
 - **54** recent plays — Imagine Dragons
-- **53** recent plays — Yussef Dayes
+- **54** recent plays — Yussef Dayes
 - **51** recent plays — Dire Straits
 - **51** recent plays — Twi Shorts
-- **49** recent plays — Camille Saint-Saëns
-- **47** recent plays — Claude Debussy
+- **47** recent plays — Camille Saint-Saëns
+- **46** recent plays — Claude Debussy
 - **45** recent plays — Funkadelic
 - **45** recent plays — Snick Foley
 - **44** recent plays — Misted Minds
@@ -221,12 +221,12 @@ Artists above the current-rotation bar that the collection has **no** albums by 
 - **42** recent plays — Solace Sonique
 - **39** recent plays — Kidz Bop Kids
 - **39** recent plays — sweetHz
-- **38** recent plays — George Frideric Handel
-- **37** recent plays — Ludwig van Beethoven
+- **37** recent plays — George Frideric Handel
 - **36** recent plays — Glass Trio
+- **36** recent plays — El Gant
 - **36** recent plays — The Binaural Monk
 - **35** recent plays — Thelonious Monk
-- *…and 201 more below the top 40.*
+- *…and 197 more below the top 40.*
 
 ## Anchors off the rotation (42)
 

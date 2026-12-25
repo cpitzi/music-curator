@@ -4,8 +4,8 @@ category: "Hip-Hop"
 subcategory: "Underground"
 era: "1999-now"
 rotation: "current"
-plays: 3460
-last_played: "2026-12-22"
+plays: 3462
+last_played: "2026-12-23"
 followed_at: "2026-07-23"
 album_count: 5
 tags: ["artist", "hip-hop", "rotation-current", "source-follow"]
@@ -15,9 +15,9 @@ tags: ["artist", "hip-hop", "rotation-current", "source-follow"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** current — still in play. 2,111 plays in the trailing 18 months (3,460 lifetime, 173 h), last on 2026-12-22.
+**Rotation:** current — still in play. 2,112 plays in the trailing 18 months (3,462 lifetime, 173 h), last on 2026-12-23.
 
-**By year:** 2017 ▁3 · 2019 ▁1 · 2021 ▁1 · 2022 ▃414 · 2023 ▁71 · 2024 ▅709 · 2025 █1,172 · 2026 █1,089
+**By year:** 2017 ▁3 · 2019 ▁1 · 2021 ▁1 · 2022 ▃414 · 2023 ▁71 · 2024 ▅709 · 2025 █1,172 · 2026 █1,091
 
 **Session ties:** [[Blockhead]] · [[Cannibal Ox]] · [[DJ Krush]] · [[El-P]] · [[Homeboy Sandman]] · [[Illogic]] · [[Mr. Lif]] · [[Murs]] · [[Vast Aire]]
 

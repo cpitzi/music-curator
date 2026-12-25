@@ -14,7 +14,7 @@ tags: ["artist", "jazz", "rotation-current"]
 
 **Category:** Jazz › [[Fusion]]
 
-**Rotation:** current — still in play. 16 plays in the trailing 18 months (49 lifetime, 2 h), last on 2026-11-25.
+**Rotation:** current — still in play. 15 plays in the trailing 18 months (49 lifetime, 2 h), last on 2026-11-25.
 
 **By year:** 2021 ▂4 · 2025 █37 · 2026 ▃8
 

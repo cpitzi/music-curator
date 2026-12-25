@@ -4,7 +4,7 @@ category: "Hip-Hop"
 subcategory: "Underground"
 rotation: "current"
 plays: 485
-last_played: "2026-12-22"
+last_played: "2026-12-23"
 followed_at: "2026-07-23"
 source: "spotify-follow"
 album_count: 0
@@ -15,7 +15,7 @@ tags: ["artist", "hip-hop", "rotation-current", "source-follow"]
 
 **Category:** Hip-Hop › [[Underground]]
 
-**Rotation:** current — still in play. 485 plays in the trailing 18 months (485 lifetime, 23 h), last on 2026-12-22.
+**Rotation:** current — still in play. 485 plays in the trailing 18 months (485 lifetime, 23 h), last on 2026-12-23.
 
 **By year:** 2025 ▁19 · 2026 █466
 

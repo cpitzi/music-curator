@@ -14,7 +14,7 @@ tags: ["artist", "jazz", "rotation-current", "source-follow"]
 
 **Category:** [[Jazz]]
 
-**Rotation:** current — still in play. 80 plays in the trailing 18 months (122 lifetime, 9 h), last on 2026-12-17.
+**Rotation:** current — still in play. 79 plays in the trailing 18 months (122 lifetime, 9 h), last on 2026-12-17.
 
 **By year:** 2025 █112 · 2026 ▂10
 

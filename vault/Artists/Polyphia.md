@@ -15,7 +15,7 @@ tags: ["artist", "rock", "rotation-current", "source-follow"]
 
 **Category:** Rock › [[Progressive]]
 
-**Rotation:** current — still in play. 18 plays in the trailing 18 months (42 lifetime, 2 h), last on 2026-11-25.
+**Rotation:** current — still in play. 17 plays in the trailing 18 months (42 lifetime, 2 h), last on 2026-11-25.
 
 **By year:** 2021 ▃4 · 2022 ▆10 · 2024 ▁1 · 2025 █14 · 2026 ▇13
 

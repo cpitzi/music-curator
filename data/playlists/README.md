@@ -6,8 +6,8 @@ Each dated folder is one backup:
 - `playlists.json`: every playlist, with its tracks in order.
 - `csv/`: the same tracks, one file per playlist.
 
-Every track carries its Spotify URI, so a playlist can be rebuilt from these
-files. No tool reads them, and they do not feed the inventory or the vault.
+Every track carries its URI, so a playlist can be rebuilt from these files,
+except where a limit below says otherwise. No tool reads them, and they do not feed the inventory or the vault.
 
 ## 2026-12-30
 
@@ -35,9 +35,15 @@ files. No tool reads them, and they do not feed the inventory or the vault.
 
 Limits:
 
+- Aesop Bach cannot be rebuilt on Spotify. All 16 of its tracks are the
+  playlist owner's local files (`spotify:local:` URIs), so this is only a track
+  listing.
 - Playlists marked "harvest" were read on 2026-12-19. On 2026-12-30 their live
   track counts still matched, except Aesop Bach, which Spotify would not return.
 - Playlists marked "live" have no added dates, and no descriptions except
   New Names. The Spotify connector does not return either.
+- `live_total` in the JSON is the live track count seen on 2026-12-30. Whether a
+  playlist is public on Spotify is recorded only for the "harvest" ones.
+- Descriptions are stored as Spotify returned them, HTML included.
 - Liked Songs are not included.
 - The owners of followed playlists are left out, because this repo is public.

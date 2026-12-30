@@ -45,6 +45,7 @@ run's static artifacts (distilled profile + raw input tree).
 | `examples/music-tree` | The raw library tree fed in, kept as an input fixture. |
 | `harvest/` | The live Spotify harvester — three n8n workflows on LXC 113, each generated from a `gen_*.py` (edit the generator, never the emitted JSON): a **daily producer** → Redis queue, a **monthly consumer** that rolls up and lands `data/harvests/YYYY-MM.json` via an auto-merged PR, and a 15-minute **follow watcher** that captures new follows plus what was playing at the time. See `harvest/README.md` for the schemas and the redeploy gotchas. |
 | `data/harvests/` | Committed monthly roll-ups (`YYYY-MM.json`, schema v2). Raw daily snapshots are gitignored and live only in Redis until drained. **Nothing reads these yet** — folding them into the inventory is deliberate and human-in-the-loop, never an automatic rewrite. |
+| `data/playlists/` | Dated one-time backups of the Spotify playlists (`YYYY-MM-DD/playlists.json` plus one CSV per playlist), with full track lists. No tool reads them. Owners of followed playlists are left out because the repo is public. |
 | `roadmap/roadmap.md` | Planned capabilities, grounded in threads from the original run (periodic Spotify harvest, streaming + collection merge, skill packaging). |
 
 ## Conventions to respect
